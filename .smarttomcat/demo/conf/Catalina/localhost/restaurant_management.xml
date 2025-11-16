@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context docBase="C:\Users\Admin\OneDrive\Documents\NetBeansProjects\restaurant_management\target\restaurant_management-1.0-SNAPSHOT" path="/restaurant_management">
+  <Resource auth="Container" driverClassName="com.mysql.cj.jdbc.Driver" maxIdle="10" maxTotal="20" maxWaitMillis="10000" name="jdbc/RestaurantDB" password="root" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/restaurant_db?useSSL=false&amp;serverTimezone=UTC&amp;sessionVariables=sql_mode=&apos;ANSI_QUOTES&apos;" username="root"/>
+</Context>
