@@ -126,12 +126,6 @@
                 </div>
             </c:if>
             
-            <div class="demo-info">
-                <strong>🔑 Tài khoản demo:</strong><br>
-                Username: <strong>bob_staff</strong><br>
-                Password: <strong>password123</strong>
-            </div>
-            
             <form action="${pageContext.request.contextPath}/staff/login" method="post">
                 <div class="form-group">
                     <label for="username">Tên đăng nhập:</label>

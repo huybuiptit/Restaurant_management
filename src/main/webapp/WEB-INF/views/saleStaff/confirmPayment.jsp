@@ -33,13 +33,10 @@
             
             <div style="text-align: center; margin-top: 40px;">
                 <p style="color: #666; margin-bottom: 20px; font-size: 1.1em;">
-                    You can now print the receipt and deliver it to the customer
+                    Thanh toán đã hoàn tất. Hóa đơn đã được in trước đó.
                 </p>
                 
                 <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
-                    <button onclick="window.print()" class="btn btn-primary">
-                        🖨️ Print Receipt
-                    </button>
                     <a href="${pageContext.request.contextPath}/saleStaff/searchTable" class="btn btn-success">
                         Process Another Payment
                     </a>
@@ -76,12 +73,6 @@
             </div>
         </div>
     </div>
-    
-    <style media="print">
-        .nav, .btn { display: none; }
-        body { background: white; }
-        .container { box-shadow: none; }
-    </style>
 </body>
 </html>
 

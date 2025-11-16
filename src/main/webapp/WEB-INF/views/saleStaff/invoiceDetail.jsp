@@ -81,6 +81,10 @@
                         </a>
                         
                         <c:if test="${invoice.status == 'Pending'}">
+                            <button onclick="window.print()" class="btn btn-primary">
+                                🖨️ Print Invoice
+                            </button>
+                            
                             <a href="${pageContext.request.contextPath}/saleStaff/paymentMethod?invoiceId=${invoice.id}&tableId=${table.id}" 
                                class="btn btn-success">
                                 Proceed to Payment →
@@ -97,6 +101,13 @@
             </c:if>
         </div>
     </div>
+    
+    <style media="print">
+        .nav, .btn { display: none !important; }
+        body { background: white; padding: 20px; }
+        .container { box-shadow: none; }
+        .header { background: white !important; color: #333 !important; }
+    </style>
 </body>
 </html>
 
